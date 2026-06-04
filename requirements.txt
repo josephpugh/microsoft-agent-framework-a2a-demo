@@ -1,0 +1,14 @@
+# Microsoft Agent Framework + A2A protocol integration.
+# These are pre-release at time of writing; install with: pip install --pre -r requirements.txt
+agent-framework-a2a
+agent-framework-openai
+
+# Agent 365 observability (OpenTelemetry instrumentation for LLM calls and tools).
+microsoft_agents_a365_observability_core
+microsoft-opentelemetry
+
+# Weather tool + server runtime.
+httpx
+pydantic
+python-dotenv
+uvicorn
